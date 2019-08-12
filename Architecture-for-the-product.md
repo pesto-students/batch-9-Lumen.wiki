@@ -1,1 +1,1 @@
-Welcome to the batch-9-Lumen wiki!
+This page contains the architecture used for building the Lumen( An blogging application.)
