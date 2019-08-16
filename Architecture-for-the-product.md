@@ -14,14 +14,20 @@ username: {type: String, unique: true}
 }
 ```
 
-### Posts Model
+### Blogs Model
 ```
 {
 userId: {type: ObjectId, ref: userModel},
 title: {type:String},
-content: {type: String},
+content: [
+     {
+     _id,
+     type,
+     content
+   }
+   ],
 likes:[userArray],
-private: boolean
+private: boolean,
 }
 ```
 
