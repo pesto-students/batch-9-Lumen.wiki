@@ -55,7 +55,7 @@ Request: Content-type: application/json
 Response: Content-type: application/json
     body: {token: "tokenString"}
 ```
-### 2. Posts API: /posts
+### 2. Blogs API: /posts
 a. PUT /
 ``````
 Request: Content-type: application/json
